@@ -1,8 +1,11 @@
 import "./globals.css";
+import Navbar from "@/app/src/components/Navbar";
+import AiNode from "@/app/src/components/AiNode";
 
 export const metadata = {
-  title: "Lunaris-Coding",
-  description: "Traemos tus metas y aspiraciones a la realidad",
+  title: "Lunaris-Coding | Software & Automatización",
+  description:
+    "Digitalización, automatización y desarrollo de software a medida para empresas en crecimiento.",
 };
 
 export default function RootLayout({
@@ -12,7 +15,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="es">
-      <body>{children}</body>
+      <body>
+        <Navbar />
+        {children}
+      </body>
     </html>
   );
 }

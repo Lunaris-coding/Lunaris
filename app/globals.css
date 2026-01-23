@@ -1,9 +1,10 @@
 :root {
-  --primary: #0B2545;
-  --secondary: #13315C;
-  --accent: #134074;
-  --muted: #8DA9C4;
-  --bg: #EEF4ED;
+  --primary: #0B2545;     /* Azul profundo (texto principal) */
+  --secondary: #13315C;   /* Azul secciones */
+  --accent: #134074;      /* Azul acento */
+  --muted: #8DA9C4;       /* Texto secundario */
+  --bg: #EEF4ED;          /* Blanco suave */
+  --white: #ffffff;
 }
 
 * {
@@ -13,7 +14,9 @@
 }
 
 body {
-  background: var(--primary);
-  color: var(--bg);
+  background: var(--bg);
+  color: var(--primary);
   font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.6;
+  ;
 }

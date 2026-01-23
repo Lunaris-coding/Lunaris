@@ -1,0 +1,38 @@
+.wrapper {
+  position: relative;
+  width: 260px;
+  height: 260px;
+  margin: 0 auto;
+}
+
+.core {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(19, 64, 116, 0.9),
+    rgba(11, 37, 69, 1)
+  );
+  box-shadow:
+    0 0 40px rgba(19, 64, 116, 0.45),
+    inset 0 0 30px rgba(255, 255, 255, 0.08);
+}
+
+.connection {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120px;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(19, 64, 116, 0.6),
+    transparent
+  );
+  transform-origin: left center;
+}
